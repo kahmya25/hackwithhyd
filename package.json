@@ -1,0 +1,15 @@
+{
+  "name": "resolveiq",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ResolveIQ — AI-Powered Incident Intelligence & Response Agent with Persistent Organizational Memory",
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"cyan,violet\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
